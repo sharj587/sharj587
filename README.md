@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @sharjeelKhan
-- 👀 I’m interested in Coding
-- 🌱 I’m currently learning Solidity
-- 💞️ I’m looking to collaborate on BLOCKCHAIN Work
-- 📫 You can contact me via Email skingt4@gmail.com is my email address.
+# Sharjeel Khan — Founder, SEOBASH
 
-<!---
-sharj587/sharj587 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am an SEO consultant with 6 years of experience helping local and home-service businesses grow their visibility on Google Search and Google Maps. Through SEOBASH, I work with clients internationally, including in the US and UK, from Kasur, Pakistan.
+
+## What I do
+
+- Local SEO & Google Maps ranking
+- Google Business Profile optimization & reinstatement
+- Technical & on-page SEO
+- Link building & citations
+- SEO audits & reporting
+
+**Website:** [seobash.us](https://seobash.us)
